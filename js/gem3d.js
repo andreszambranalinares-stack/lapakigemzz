@@ -3,7 +3,6 @@
   const canvas = document.querySelector('[data-gem]');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const ring = (n, r, y, off = 0) => Array.from({ length: n }, (_, i) => {
     const a = ((i + off) / n) * Math.PI * 2;
@@ -98,15 +97,16 @@
   }
 
   function loop(time) {
-    yaw = 0.4 + time * 0.00035;
-    pitch = 0.42 + Math.sin(time * 0.0007) * 0.22;
-    canvas.style.translate = `0 ${Math.sin(time * 0.0011) * 10}px`;
+    yaw = 0.4 + time * 0.0007;
+    pitch = 0.48 + Math.sin(time * 0.0009) * 0.34;
+    canvas.style.rotate = `${Math.sin(time * 0.0006) * 11}deg`;
+    canvas.style.translate = `0 ${Math.sin(time * 0.0014) * 16}px`;
     render(time);
     raf = requestAnimationFrame(loop);
   }
   const play = () => {
     cancelAnimationFrame(raf);
-    if (visible && !still && !document.hidden) raf = requestAnimationFrame(loop);
+    if (visible && !document.hidden) raf = requestAnimationFrame(loop);
   };
 
   new ResizeObserver(resize).observe(canvas);
