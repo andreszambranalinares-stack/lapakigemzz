@@ -1,272 +1,279 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#101c83" />
-    <meta
-      name="description"
-      content="Gemas dentales en Jerez de la Frontera. Swarovski, Preciosa, oro de 18k y diseños personalizados con cita previa."
-    />
-    <meta name="robots" content="index,follow" />
-    <title>LA.PAKI GEMZZ | Tooth gems en Jerez</title>
-    <link rel="icon" href="assets/logo.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "LA.PAKI GEMZZ",
-        "description": "Servicio de gemas dentales con Swarovski, Preciosa y oro de 18 quilates.",
-        "areaServed": "Jerez de la Frontera",
-        "sameAs": ["https://www.instagram.com/lapakigemzz/"]
-      }
-    </script>
-    <script src="app.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LA.PAKI GEMZZ | Tooth gems en Jerez · Diseña tu sonrisa</title>
+  <meta name="description" content="Gemas dentales en Jerez de la Frontera: Swarovski, Preciosa, oro de 18k y glow. Prueba tu diseño en el simulador y reserva por Instagram.">
+  <meta name="theme-color" content="#05071a">
+  <link rel="canonical" href="https://andreszambranalinares-stack.github.io/lapakigemzz/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="LA.PAKI GEMZZ · Tooth gems en Jerez">
+  <meta property="og:description" content="Diseña tu set de gemas dentales y reserva por Instagram.">
+  <meta property="og:url" content="https://andreszambranalinares-stack.github.io/lapakigemzz/">
+  <meta property="og:image" content="https://andreszambranalinares-stack.github.io/lapakigemzz/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;700;900&display=swap">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/gems.js?v=5" defer></script>
+  <script src="js/gem3d.js?v=5" defer></script>
+  <script src="js/studio.js?v=5" defer></script>
+  <script src="app.js?v=5" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "LA.PAKI GEMZZ",
+    "description": "Gemas dentales con Swarovski, Preciosa y oro de 18 quilates, con cita previa.",
+    "url": "https://andreszambranalinares-stack.github.io/lapakigemzz/",
+    "image": "https://andreszambranalinares-stack.github.io/lapakigemzz/assets/og.jpg",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jerez de la Frontera", "addressRegion": "Cádiz", "addressCountry": "ES" },
+    "sameAs": ["https://www.instagram.com/lapakigemzz/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <canvas class="sky" data-sky aria-hidden="true"></canvas>
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
 
-    <header class="site-header" data-header>
-      <a class="brand" href="#inicio" aria-label="LA.PAKI GEMZZ, inicio">
-        <img src="assets/logo.png" alt="LA.PAKI GEMZZ" width="186" height="55" />
+  <header class="site-header" data-header>
+    <a class="brand" href="#inicio" aria-label="LA.PAKI GEMZZ, inicio">
+      <img src="assets/logo-white.png" alt="LA.PAKI GEMZZ" width="640" height="156">
+    </a>
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#estudio">Diseña tu set</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#cuidados">Cuidados</a>
+      <a class="btn btn-primary btn-small" href="https://ig.me/m/lapakigemzz" target="_blank" rel="noopener">Reservar cita</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menú"><span></span><span></span></button>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="kicker">Tooth gems · Jerez de la Frontera</p>
+        <h1>
+          <span class="line"><span>Tu sonrisa</span></span>
+          <span class="line"><span class="shine">con más flow</span></span>
+        </h1>
+        <p class="lead">Gemas dentales diseñadas para tu estilo. Swarovski, Preciosa y piezas de oro de 18k aplicadas con cita previa.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#estudio" data-magnetic>Diseña tu set <span aria-hidden="true">✦</span></a>
+          <a class="btn btn-ghost" href="https://ig.me/m/lapakigemzz" target="_blank" rel="noopener" data-magnetic>Reservar por Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>Sin perforar</strong><span>aplicación externa</span></li>
+          <li><strong>A medida</strong><span>diseño contigo</span></li>
+          <li><strong>Oro 18k</strong><span>y cristal</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="orbit orbit-a" aria-hidden="true"><i></i></div>
+        <div class="orbit orbit-b" aria-hidden="true"><i></i></div>
+        <canvas class="diamond" data-diamond role="img" aria-label="Gema tallada en 3D. Arrastra para girarla."></canvas>
+        <figure class="float-card float-a" data-depth="18"><img src="assets/trabajo-08.webp" alt="Gemas plateadas en forma de lágrima" width="653" height="696"><figcaption>Silver tears</figcaption></figure>
+        <figure class="float-card float-b" data-depth="30"><img src="assets/trabajo-02.webp" alt="Gemas azules e irisadas" width="620" height="482"><figcaption>Color mix</figcaption></figure>
+        <p class="drag-hint" aria-hidden="true">arrastra la gema</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee>
+        <p>Swarovski <i>✦</i> Preciosa <i>✦</i> Oro 18k <i>✦</i> Glow in the dark <i>✦</i> Jerez <i>✦</i></p>
+        <p>Swarovski <i>✦</i> Preciosa <i>✦</i> Oro 18k <i>✦</i> Glow in the dark <i>✦</i> Jerez <i>✦</i></p>
+      </div>
+    </div>
+
+    <section class="section" id="trabajos" aria-labelledby="t-trabajos">
+      <header class="section-head reveal">
+        <p class="kicker">Trabajos reales</p>
+        <h2 id="t-trabajos">Brilla a tu manera</h2>
+        <p>De un punto de luz minimal a un set completo. Toca una foto para verla de cerca.</p>
+      </header>
+      <div class="filters reveal" role="group" aria-label="Filtrar trabajos">
+        <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" data-filter="minimal" aria-pressed="false">Minimal</button>
+        <button type="button" data-filter="color" aria-pressed="false">Color</button>
+        <button type="button" data-filter="bold" aria-pressed="false">Full set</button>
+      </div>
+      <div class="gallery">
+        <button class="shot reveal" type="button" data-cat="bold"><img src="assets/trabajo-01.webp" alt="Composición dental con múltiples gemas doradas" width="665" height="566" loading="lazy"><span>Full set</span></button>
+        <button class="shot reveal" type="button" data-cat="color"><img src="assets/trabajo-04.webp" alt="Flor de gemas rosas y gema individual" width="652" height="686" loading="lazy"><span>Flower set</span></button>
+        <button class="shot reveal" type="button" data-cat="minimal"><img src="assets/trabajo-08.webp" alt="Diseño simétrico con lágrimas plateadas" width="653" height="696" loading="lazy"><span>Silver tears</span></button>
+        <button class="shot reveal" type="button" data-cat="color"><img src="assets/trabajo-02.webp" alt="Gemas dentales azules e iridiscentes" width="620" height="482" loading="lazy"><span>Color mix</span></button>
+        <button class="shot reveal" type="button" data-cat="minimal"><img src="assets/trabajo-07.webp" alt="Sonrisa con gemas iridiscentes en un lateral" width="618" height="676" loading="lazy"><span>Soft shine</span></button>
+        <button class="shot reveal" type="button" data-cat="bold"><img src="assets/trabajo-06.webp" alt="Composición maximalista con gemas doradas y blancas" width="665" height="545" loading="lazy"><span>Freestyle</span></button>
+        <button class="shot reveal" type="button" data-cat="bold"><img src="assets/trabajo-05.webp" alt="Sonrisa con línea de gemas frontales" width="560" height="488" loading="lazy"><span>Ice line</span></button>
+        <button class="shot reveal" type="button" data-cat="minimal"><img src="assets/trabajo-03.webp" alt="Gema dental individual dorada" width="614" height="656" loading="lazy"><span>Solo gem</span></button>
+      </div>
+    </section>
+
+    <section class="section studio-section" id="estudio" aria-labelledby="t-estudio">
+      <header class="section-head reveal">
+        <p class="kicker">Gem lab · simulador</p>
+        <h2 id="t-estudio">Diseña tu set</h2>
+        <p>Elige una pieza y toca un diente para colocarla. Arrástrala para moverla o tócala para quitarla.</p>
+      </header>
+
+      <div class="studio reveal" data-studio>
+        <div class="stage" data-stage>
+          <svg class="mouth" data-mouth viewBox="0 0 800 480" aria-label="Boca para colocar gemas"></svg>
+          <div class="stage-tools">
+            <button type="button" data-act="lights" aria-pressed="false">☾ Apagar luz</button>
+            <button type="button" data-act="undo">↺ Deshacer</button>
+            <button type="button" data-act="clear">✕ Limpiar</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="tabs" role="group" aria-label="Tipo de pieza" data-tabs></div>
+          <div class="swatches" data-swatches></div>
+          <div class="colors" data-colors hidden>
+            <p>Color de la forma</p>
+            <div data-color-list></div>
+          </div>
+          <label class="size">Tamaño <input type="range" min="0.7" max="1.6" step="0.05" value="1" data-size></label>
+          <div class="presets">
+            <p>Sets de inspiración</p>
+            <div data-presets></div>
+          </div>
+        </div>
+
+        <div class="summary">
+          <div>
+            <h3>Tu selección <span data-count>0</span></h3>
+            <ul data-list><li class="empty">Aún no has puesto ninguna gema.</li></ul>
+          </div>
+          <div class="summary-actions">
+            <button class="btn btn-primary" type="button" data-act="send">Copiar pedido y abrir Instagram <span aria-hidden="true">↗</span></button>
+            <button class="btn btn-ghost" type="button" data-act="image">Guardar imagen</button>
+            <button class="btn btn-ghost" type="button" data-act="link">Copiar enlace</button>
+          </div>
+          <p class="note" data-status role="status">Simulación orientativa: el diseño final se adapta a tus dientes y al stock disponible.</p>
+        </div>
+      </div>
+      <noscript><p class="note">Activa JavaScript para usar el simulador.</p></noscript>
+    </section>
+
+    <section class="section" id="catalogo" aria-labelledby="t-catalogo">
+      <header class="section-head reveal">
+        <p class="kicker">Tu joyero dental</p>
+        <h2 id="t-catalogo">Elige tu energía</h2>
+        <p>Tonos y piezas sujetos a disponibilidad. Escríbenos con tu favorita y te enseñamos el stock actual.</p>
+      </header>
+      <div class="families">
+        <article class="family reveal" data-tilt data-family="round">
+          <div class="family-art" data-art></div>
+          <h3>Crystal color</h3>
+          <p>Redondas en transparentes, rosas, azules, verdes, rojos y efectos irisados.</p>
+          <span>Swarovski · Preciosa</span>
+        </article>
+        <article class="family reveal" data-tilt data-family="shape">
+          <div class="family-art" data-art></div>
+          <h3>Fancy shapes</h3>
+          <p>Corazones, estrellas, gotas, marquise, rectángulos y composiciones a medida.</p>
+          <span>Formas especiales</span>
+        </article>
+        <article class="family reveal" data-tilt data-family="gold">
+          <div class="family-art" data-art></div>
+          <h3>Gold icons</h3>
+          <p>Charms de oro de 18 quilates para convertir un detalle en el centro del set.</p>
+          <span>Oro 18k</span>
+        </article>
+        <article class="family reveal" data-tilt data-family="glow">
+          <div class="family-art" data-art></div>
+          <h3>Glow mode</h3>
+          <p>Piezas fotoluminiscentes que se cargan con luz y brillan en la oscuridad.</p>
+          <span>After dark</span>
+        </article>
+      </div>
+      <a class="pdf-link reveal" href="assets/catalogo-la-paki-gemzz.pdf" target="_blank" rel="noopener">
+        <span><small>Catálogo visual · PDF</small>Ver todos los colores, formas y composiciones</span>
+        <strong aria-hidden="true">↗</strong>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
-        <span></span><span></span><span></span>
-        <span class="sr-only">Abrir menú</span>
-      </button>
-      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
-        <a href="#trabajos">Trabajos</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#cuidados">Cuidados</a>
-        <a class="nav-cta" href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noreferrer">Reservar cita</a>
-      </nav>
-    </header>
+    </section>
 
-    <main id="contenido">
-      <section class="hero" id="inicio">
-        <div class="hero-noise" aria-hidden="true"></div>
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Tooth gems · Jerez de la Frontera</p>
-          <h1>Tu sonrisa<br /><em>con más flow</em></h1>
-          <p class="hero-lead">
-            Gemas dentales diseñadas para tu estilo. Swarovski, Preciosa y piezas de oro de 18k aplicadas con cita previa.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-light" href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noreferrer">
-              Reservar por Instagram <span aria-hidden="true">↗</span>
-            </a>
-            <a class="text-link" href="#trabajos">Ver resultados <span aria-hidden="true">↓</span></a>
-          </div>
-          <ul class="trust-row" aria-label="Características del servicio">
-            <li>Diseño personalizado</li>
-            <li>Cita previa</li>
-          </ul>
-        </div>
+    <section class="section" aria-labelledby="t-proceso">
+      <header class="section-head reveal">
+        <p class="kicker">Fácil y a tu rollo</p>
+        <h2 id="t-proceso">Así funciona</h2>
+      </header>
+      <ol class="steps" data-steps>
+        <li class="reveal"><span>01</span><h3>Cuéntanos tu idea</h3><p>Escríbenos por Instagram con una referencia o el diseño que has hecho en el simulador.</p></li>
+        <li class="reveal"><span>02</span><h3>Diseñamos contigo</h3><p>Confirmamos forma, color, colocación, disponibilidad y precio.</p></li>
+        <li class="reveal"><span>03</span><h3>Ven a brillar</h3><p>Acude a tu cita en Jerez y te explicamos todos los cuidados.</p></li>
+      </ol>
+      <figure class="studio-photo reveal">
+        <img src="assets/hero.webp" alt="Aplicación de gemas dentales en un evento, con el rótulo Tooth Gemzz al fondo" width="612" height="658" loading="lazy">
+        <figcaption><strong>También en eventos</strong><span>Así se vive una sesión de LA.PAKI.</span></figcaption>
+      </figure>
+    </section>
 
-        <div class="hero-visual reveal" aria-label="Aplicación de gemas dentales de LA.PAKI GEMZZ">
-          <figure class="hero-photo">
-            <img src="assets/hero.webp" alt="Aplicación profesional de gemas dentales en un evento" />
-            <figcaption>Shine session · LA.PAKI</figcaption>
-          </figure>
-          <figure class="hero-detail">
-            <img src="assets/trabajo-02.webp" alt="Composición de gemas dentales de colores" />
-          </figure>
-          <div class="hero-stamp" aria-hidden="true">
-            <strong>100%</strong><span>tu estilo</span>
-          </div>
-        </div>
-      </section>
+    <section class="section" id="cuidados" aria-labelledby="t-cuidados">
+      <header class="section-head reveal">
+        <p class="kicker">Cuida tu shine</p>
+        <h2 id="t-cuidados">Antes y después</h2>
+        <p>Unos cuidados sencillos ayudan a que la aplicación se mantenga en buenas condiciones.</p>
+      </header>
+      <div class="care">
+        <article class="reveal"><b>1 h</b><h3>Primera hora</h3><p>No comas ni bebas durante la primera hora después de la aplicación.</p></article>
+        <article class="reveal"><b>12 h</b><h3>Primeras 12 horas</h3><p>Evita cepillar directamente la zona y los alimentos muy duros o pegajosos.</p></article>
+        <article class="reveal"><b>∞</b><h3>Higiene habitual</h3><p>Después, mantén tu rutina de higiene con suavidad alrededor de la pieza.</p></article>
+      </div>
+      <div class="faq">
+        <details class="reveal" name="faq"><summary>¿Duele la aplicación?</summary><p>La aplicación es externa, no requiere perforación y normalmente resulta indolora.</p></details>
+        <details class="reveal" name="faq"><summary>¿Cuánto tiempo dura?</summary><p>La duración cambia según la pieza, el cuidado, la alimentación y las características de cada persona. Te orientaremos en la cita.</p></details>
+        <details class="reveal" name="faq"><summary>¿Cómo se retira?</summary><p>No intentes retirarla con objetos. Si quieres quitarla antes de que caiga, consulta a un profesional dental.</p></details>
+        <details class="reveal" name="faq"><summary>¿Puedo elegir cualquier diseño?</summary><p>Partimos de tu idea y la adaptamos a la anatomía dental y al stock disponible para lograr un resultado equilibrado.</p></details>
+        <details class="reveal" name="faq"><summary>¿Cuánto cuesta?</summary><p>Depende de las piezas y de la composición. Envíanos tu diseño por Instagram y te confirmamos precio y disponibilidad.</p></details>
+      </div>
+    </section>
 
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <div class="ticker-group">
-            <span>SWAROVSKI</span><i>✦</i><span>PRECIOSA</span><i>✦</i><span>ORO 18K</span><i>✦</i><span>GLOW</span><i>✦</i>
-          </div>
-          <div class="ticker-group">
-            <span>SWAROVSKI</span><i>✦</i><span>PRECIOSA</span><i>✦</i><span>ORO 18K</span><i>✦</i><span>GLOW</span><i>✦</i>
-          </div>
+    <section class="final" aria-labelledby="t-final">
+      <div class="reveal">
+        <p class="kicker">Jerez de la Frontera · Cita previa</p>
+        <h2 id="t-final">¿Listx para <span class="shine">brillar?</span></h2>
+        <p>Cuéntanos qué diseño te gusta y te respondemos con disponibilidad, precio y próximas citas.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://ig.me/m/lapakigemzz" target="_blank" rel="noopener" data-magnetic>Hablar con LA.PAKI <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noopener" data-magnetic>Ver Instagram</a>
         </div>
       </div>
+    </section>
+  </main>
 
-      <section class="section work-section" id="trabajos">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow dark"><span></span> Trabajos reales</p>
-            <h2>BRILLA A TU MANERA</h2>
-          </div>
-          <p>De un punto de luz minimal a un set completo. Toca una foto para verla de cerca.</p>
-        </div>
+  <footer class="site-footer">
+    <img src="assets/logo-white.png" alt="LA.PAKI GEMZZ" width="640" height="156" loading="lazy">
+    <p>Tooth gems · Jerez de la Frontera</p>
+    <nav aria-label="Pie de página">
+      <a href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="assets/catalogo-la-paki-gemzz.pdf" target="_blank" rel="noopener">Catálogo</a>
+    </nav>
+    <small>© <span data-year>2026</span> LA.PAKI GEMZZ</small>
+    <p class="love">Creado con cariño para mi hermana mayor <span role="img" aria-label="corazón morado">💜</span></p>
+  </footer>
 
-        <div class="filter-bar" role="group" aria-label="Filtrar trabajos">
-          <button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos</button>
-          <button class="filter" type="button" data-filter="minimal" aria-pressed="false">Minimal</button>
-          <button class="filter" type="button" data-filter="color" aria-pressed="false">Color</button>
-          <button class="filter" type="button" data-filter="bold" aria-pressed="false">Full set</button>
-        </div>
+  <a class="mobile-book" data-mobile-book href="https://ig.me/m/lapakigemzz" target="_blank" rel="noopener">Reservar cita <span aria-hidden="true">↗</span></a>
 
-        <div class="gallery" data-gallery>
-          <button class="gallery-item tall" type="button" data-category="bold" data-full="assets/trabajo-01.webp" aria-label="Abrir trabajo full set dorado">
-            <img src="assets/trabajo-01.webp" alt="Composición dental con múltiples gemas doradas" loading="lazy" />
-            <span>Full set</span>
-          </button>
-          <button class="gallery-item wide" type="button" data-category="color" data-full="assets/trabajo-02.webp" aria-label="Abrir composición multicolor">
-            <img src="assets/trabajo-02.webp" alt="Gemas dentales azules e iridiscentes" loading="lazy" />
-            <span>Color mix</span>
-          </button>
-          <button class="gallery-item" type="button" data-category="minimal" data-full="assets/trabajo-03.webp" aria-label="Abrir gema dental individual">
-            <img src="assets/trabajo-03.webp" alt="Gema dental individual en color dorado" loading="lazy" />
-            <span>Solo gem</span>
-          </button>
-          <button class="gallery-item" type="button" data-category="color" data-full="assets/trabajo-04.webp" aria-label="Abrir composición floral">
-            <img src="assets/trabajo-04.webp" alt="Diseño dental de flor rosa y gema individual" loading="lazy" />
-            <span>Flower set</span>
-          </button>
-          <button class="gallery-item wide" type="button" data-category="bold" data-full="assets/trabajo-05.webp" aria-label="Abrir sonrisa con línea de gemas">
-            <img src="assets/trabajo-05.webp" alt="Sonrisa con línea de gemas frontales" loading="lazy" />
-            <span>Ice line</span>
-          </button>
-          <button class="gallery-item" type="button" data-category="bold" data-full="assets/trabajo-06.webp" aria-label="Abrir composición maximalista">
-            <img src="assets/trabajo-06.webp" alt="Composición maximalista con gemas doradas y blancas" loading="lazy" />
-            <span>Freestyle</span>
-          </button>
-          <button class="gallery-item tall" type="button" data-category="minimal" data-full="assets/trabajo-07.webp" aria-label="Abrir diseño minimal iridiscente">
-            <img src="assets/trabajo-07.webp" alt="Diseño dental con gemas iridiscentes" loading="lazy" />
-            <span>Soft shine</span>
-          </button>
-          <button class="gallery-item wide" type="button" data-category="minimal" data-full="assets/trabajo-08.webp" aria-label="Abrir diseño de lágrimas plateadas">
-            <img src="assets/trabajo-08.webp" alt="Diseño dental simétrico con lágrimas plateadas" loading="lazy" />
-            <span>Silver tears</span>
-          </button>
-        </div>
-      </section>
-
-      <section class="section catalog-section" id="catalogo">
-        <div class="section-heading light reveal">
-          <div>
-            <p class="eyebrow"><span></span> Tu joyero dental</p>
-            <h2>ELIGE TU ENERGÍA</h2>
-          </div>
-          <p>Tonos y piezas sujetos a disponibilidad. Escríbenos con tu favorita y te enseñamos el stock actual.</p>
-        </div>
-
-        <div class="catalog-grid">
-          <article class="catalog-card crystal-card reveal">
-            <span class="catalog-number">01</span>
-            <div class="catalog-gem gem-round" aria-hidden="true"></div>
-            <h3>Crystal color</h3>
-            <p>Redondas en transparentes, rosas, azules, verdes, rojos y efectos irisados.</p>
-            <span class="catalog-tag">Swarovski · Preciosa</span>
-          </article>
-          <article class="catalog-card shape-card reveal">
-            <span class="catalog-number">02</span>
-            <div class="catalog-gem gem-star" aria-hidden="true">✦</div>
-            <h3>Fancy shapes</h3>
-            <p>Corazones, estrellas, gotas, marquise, rectángulos y composiciones a medida.</p>
-            <span class="catalog-tag">Formas especiales</span>
-          </article>
-          <article class="catalog-card gold-card reveal">
-            <span class="catalog-number">03</span>
-            <div class="catalog-gem gem-gold" aria-hidden="true">★</div>
-            <h3>Gold icons</h3>
-            <p>Charms de oro de 18 quilates para convertir un detalle en el centro del set.</p>
-            <span class="catalog-tag">Oro 18k</span>
-          </article>
-          <article class="catalog-card glow-card reveal">
-            <span class="catalog-number">04</span>
-            <div class="catalog-gem gem-glow" aria-hidden="true"></div>
-            <h3>Glow mode</h3>
-            <p>Piezas fotoluminiscentes que se cargan con luz y brillan en la oscuridad.</p>
-            <span class="catalog-tag">After dark</span>
-          </article>
-        </div>
-
-        <a class="catalog-download" href="assets/catalogo-la-paki-gemzz.pdf" target="_blank">
-          <span>
-            <small>Catálogo visual · PDF</small>
-            Ver colores, formas y composiciones
-          </span>
-          <strong aria-hidden="true">↗</strong>
-        </a>
-      </section>
-
-      <section class="process-strip" aria-labelledby="proceso-title">
-        <div class="process-intro reveal">
-          <p class="eyebrow"><span></span> Fácil y a tu rollo</p>
-          <h2 id="proceso-title">ASÍ FUNCIONA</h2>
-        </div>
-        <ol>
-          <li><span>01</span><div><strong>Cuéntanos tu idea</strong><p>Escríbenos por Instagram con una referencia o tu selección.</p></div></li>
-          <li><span>02</span><div><strong>Diseñamos contigo</strong><p>Confirmamos forma, color, colocación, disponibilidad y precio.</p></div></li>
-          <li><span>03</span><div><strong>Ven a brillar</strong><p>Acude a tu cita en Jerez y te explicamos todos los cuidados.</p></div></li>
-        </ol>
-      </section>
-
-      <section class="section care-section" id="cuidados">
-        <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow dark"><span></span> Cuida tu shine</p>
-            <h2>ANTES Y DESPUÉS</h2>
-          </div>
-          <p>Unos cuidados sencillos ayudan a que la aplicación se mantenga en buenas condiciones.</p>
-        </div>
-
-        <div class="care-grid">
-          <article><span>01</span><h3>Primera hora</h3><p>No comas ni bebas durante la primera hora después de la aplicación.</p></article>
-          <article><span>02</span><h3>Primeras 12 horas</h3><p>Evita cepillar directamente la zona y los alimentos muy duros o pegajosos.</p></article>
-          <article><span>03</span><h3>Higiene habitual</h3><p>Después, mantén tu rutina de higiene con suavidad alrededor de la pieza.</p></article>
-        </div>
-
-        <div class="faq">
-          <details>
-            <summary>¿Duele la aplicación?<span>+</span></summary>
-            <p>La aplicación es externa, no requiere perforación y normalmente resulta indolora.</p>
-          </details>
-          <details>
-            <summary>¿Cuánto tiempo dura?<span>+</span></summary>
-            <p>La duración cambia según la pieza, el cuidado, la alimentación y las características de cada persona. Te orientaremos en la cita.</p>
-          </details>
-          <details>
-            <summary>¿Cómo se retira?<span>+</span></summary>
-            <p>No intentes retirarla con objetos. Si quieres quitarla antes de que caiga, consulta a un profesional dental.</p>
-          </details>
-          <details>
-            <summary>¿Puedo elegir cualquier diseño?<span>+</span></summary>
-            <p>Partimos de tu idea y la adaptamos a la anatomía dental y al stock disponible para lograr un resultado equilibrado.</p>
-          </details>
-        </div>
-      </section>
-
-      <section class="final-cta">
-        <div class="final-copy reveal">
-          <p>JEREZ DE LA FRONTERA · CITA PREVIA</p>
-          <h2>¿LISTX PARA<br /><em>BRILLAR?</em></h2>
-        </div>
-        <div class="final-card reveal">
-          <p>Cuéntanos qué diseño te gusta y te respondemos con disponibilidad, precio y próximas citas.</p>
-          <a class="button button-light" href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noreferrer">Hablar con LA.PAKI <span aria-hidden="true">↗</span></a>
-          <a href="assets/catalogo-la-paki-gemzz.pdf" target="_blank">Ver catálogo antes de elegir</a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <img src="assets/logo.png" alt="LA.PAKI GEMZZ" width="188" height="56" />
-      <p>Tooth gems · Jerez de la Frontera</p>
-      <div>
-        <a href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="#cuidados">Cuidados</a>
-        <a href="assets/catalogo-la-paki-gemzz.pdf" target="_blank">Catálogo</a>
-      </div>
-      <small>© <span data-year></span> LA.PAKI GEMZZ</small>
-      <p class="footer-love">Creado con cariño para mi hermana mayor <span aria-label="corazón morado">💜</span></p>
-    </footer>
-
-    <a class="mobile-book" href="https://www.instagram.com/lapakigemzz/" target="_blank" rel="noreferrer">Reservar cita <span aria-hidden="true">↗</span></a>
-
-    <dialog class="lightbox" data-lightbox>
-      <button type="button" data-close-lightbox aria-label="Cerrar imagen">×</button>
-      <img src="" alt="" data-lightbox-image />
-    </dialog>
-  </body>
+  <dialog class="lightbox" data-lightbox aria-label="Foto ampliada">
+    <img alt="" data-lb-img>
+    <p data-lb-caption></p>
+    <button type="button" class="lb-close" data-lb="close" aria-label="Cerrar">×</button>
+    <button type="button" class="lb-prev" data-lb="prev" aria-label="Anterior">‹</button>
+    <button type="button" class="lb-next" data-lb="next" aria-label="Siguiente">›</button>
+  </dialog>
+</body>
 </html>
