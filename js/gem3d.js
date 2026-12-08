@@ -1,6 +1,6 @@
 /* Diamante talla brillante en 3D sobre canvas, sin librerías. */
 (() => {
-  const canvas = document.querySelector('[data-diamond]');
+  const canvas = document.querySelector('[data-gem]');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -32,7 +32,7 @@
     faces.push([girdle[i], girdle[j], low[j], low[i]]);
   }
 
-  let size = 0, yaw = 0.4, pitch = 0.42, spin = 0.006, dragging = false, last = null, visible = true, raf = 0;
+  let size = 0, yaw = 0.4, pitch = 0.42, visible = true, raf = 0;
 
   const resize = () => {
     const dpr = Math.min(devicePixelRatio || 1, 2);
@@ -61,27 +61,28 @@
       if (n[0] * c[0] + n[1] * (c[1] + 0.1) + n[2] * c[2] < 0) n = n.map((x) => -x);
       const pts = v.map(([x, y, z]) => {
         const f = 3.6 / (3.6 - z);
-        return [size / 2 + x * f * size * 0.38, size * 0.46 - y * f * size * 0.38];
+        return [size / 2 + x * f * size * 0.38, size * 0.5 - y * f * size * 0.38];
       });
       return { pts, n, z: c[2], index };
     }).sort((p, q) => p.z - q.z);
 
-    const t = time * 0.001;
     for (const { pts, n, index } of projected) {
       const front = n[2] > 0;
       const d = Math.max(0, n[0] * -0.5 + n[1] * 0.65 + n[2] * 0.55);
       const spark = Math.pow(Math.max(0, Math.sin(n[0] * 5 + n[1] * 4 + yaw * 3 + index)), 8);
-      const hue = 232 + 42 * Math.sin(index * 1.7 + yaw * 2 + t * 0.4);
-      const light = Math.min(98, 24 + d * 62 + spark * 45);
+      // Casi incolora, como un cristal: algún destello irisado suelto
+      const fire = index % 7 === 0 && spark > 0.2;
+      const hue = fire ? (index * 53 + time * 0.03) % 360 : 222;
+      const light = Math.min(99, 38 + d * 50 + spark * 45 - (index % 3) * 9);
       ctx.beginPath();
       pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
       ctx.closePath();
-      ctx.fillStyle = `hsla(${hue}, 100%, ${light}%, ${front ? 0.8 : 0.35})`;
+      ctx.fillStyle = `hsla(${hue}, ${fire ? 100 : 55}%, ${light}%, ${front ? 0.84 : 0.4})`;
       ctx.fill();
-      ctx.strokeStyle = `rgba(215, 228, 255, ${front ? 0.55 : 0.14})`;
+      ctx.strokeStyle = `rgba(255, 255, 255, ${front ? 0.65 : 0.18})`;
       ctx.lineWidth = 1;
       ctx.stroke();
-      if (front && spark > 0.9) flare(pts[0][0], pts[0][1], size * 0.05 * spark);
+      if (front && spark > 0.93) flare(pts[0][0], pts[0][1], size * 0.07 * spark);
     }
   }
 
@@ -97,11 +98,9 @@
   }
 
   function loop(time) {
-    if (!dragging) {
-      yaw += spin;
-      spin += (0.006 - spin) * 0.02;
-      pitch += (0.42 - pitch) * 0.02;
-    }
+    yaw = 0.4 + time * 0.00035;
+    pitch = 0.42 + Math.sin(time * 0.0007) * 0.22;
+    canvas.style.translate = `0 ${Math.sin(time * 0.0011) * 10}px`;
     render(time);
     raf = requestAnimationFrame(loop);
   }
@@ -109,24 +108,6 @@
     cancelAnimationFrame(raf);
     if (visible && !still && !document.hidden) raf = requestAnimationFrame(loop);
   };
-
-  canvas.addEventListener('pointerdown', (e) => {
-    dragging = true;
-    last = [e.clientX, e.clientY];
-    canvas.setPointerCapture(e.pointerId);
-  });
-  canvas.addEventListener('pointermove', (e) => {
-    if (!dragging) return;
-    const dx = e.clientX - last[0], dy = e.clientY - last[1];
-    last = [e.clientX, e.clientY];
-    yaw += dx * 0.01;
-    pitch = Math.max(-0.9, Math.min(1.3, pitch + dy * 0.008));
-    spin = Math.max(-0.08, Math.min(0.08, dx * 0.004));
-    if (still) render(0);
-  });
-  const release = () => { dragging = false; };
-  canvas.addEventListener('pointerup', release);
-  canvas.addEventListener('pointercancel', release);
 
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; play(); }).observe(canvas);

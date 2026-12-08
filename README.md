@@ -8,11 +8,10 @@ Web de gemas dentales en Jerez de la Frontera. Un escaparate visual con trabajos
 
 ## Qué incluye
 
-- **Simulador "Diseña tu set"**: se colocan las piezas del catálogo sobre una sonrisa, con modo a oscuras para las glow, sets de inspiración, guardar imagen, enlace para compartir y pedido listo para pegar en Instagram.
-- Gema 3D interactiva y cielo de destellos en canvas, sin librerías.
-- Galería con filtros y visor (teclado y gestos táctiles).
-- Catálogo por familias y PDF, cuidados y preguntas frecuentes.
-- Adaptada a móvil, tablet y escritorio; respeta el movimiento reducido.
+- Portada con el logotipo y una gema 3D que gira sola (canvas, sin librerías).
+- Mural de trabajos con visor de fotos.
+- Piezas disponibles, cómo pedir cita, cuidados y preguntas frecuentes.
+- Adaptada a móvil, tablet y escritorio.
 
 ## Ejecutar en local
 
@@ -29,9 +28,8 @@ cd lapakigemzz
 | --- | --- |
 | `index.html` | Contenido y estructura semántica. |
 | `styles.css` | Diseño, adaptación a pantallas y animaciones. |
-| `app.js` | Menú, galería, apariciones y efectos. |
+| `app.js` | Cabecera, lista de piezas y visor de fotos. |
 | `js/gems.js` | Piezas del catálogo (códigos del PDF) y su dibujo SVG. **Para añadir o quitar piezas, se edita aquí.** |
-| `js/studio.js` | Simulador de sets. |
 | `js/gem3d.js` | Gema 3D de la portada. |
 | `assets/` | Logotipo, fotografías y catálogo PDF. |
 
