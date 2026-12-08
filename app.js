@@ -17,7 +17,7 @@ const view = viewer.querySelector('[data-view]');
 let current = 0;
 const show = (i) => {
   current = (i + photos.length) % photos.length;
-  view.src = photos[current].src;
+  view.src = photos[current].dataset.full;
   view.alt = photos[current].alt;
 };
 photos.forEach((img, i) => img.parentElement.addEventListener('click', () => { show(i); viewer.showModal(); }));

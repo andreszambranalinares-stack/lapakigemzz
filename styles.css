@@ -55,6 +55,7 @@ p { margin: 0 0 1em; max-width: 34em; }
 
 .pieces { padding: clamp(80px, 10vw, 150px) var(--edge) 0; }
 .intro p { font-size: 19px; }
+.tray { width: 100%; height: clamp(220px, 38vw, 520px); object-fit: cover; margin-top: 30px; }
 .stones { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 26px 8px; margin: 0; padding: 0; list-style: none; text-align: center; font-size: 14px; line-height: 1.25; }
 .stones svg { width: 56px; height: 56px; margin: 0 auto 10px; filter: drop-shadow(0 6px 6px rgba(11, 13, 58, .28)); transition: transform .35s cubic-bezier(.2, 1.6, .4, 1); }
 .stones li:hover svg { transform: rotate(18deg) scale(1.25); }
